@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "858075178030",
+    "project_id": "hackfusion-f0648",
+    "storage_bucket": "hackfusion-f0648.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858075178030:android:0c0776e9b511bf33f52bbf",
+        "android_client_info": {
+          "package_name": "com.cricketapp.hackfusion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqBtVE2cYapyExai-EH0ElrPxb_uZLFrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
