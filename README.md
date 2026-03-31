@@ -78,13 +78,5 @@ Open in Android Studio.
 Connect to Firebase and set up Firestore.
 Run the project on an Android Emulator 📱 or Physical Device.
 
-👨‍💻 Contributors
-👤 Shubham Rajurpalle
-📧 rajurpalleshubham1802@gmail.com
-👤 Shivam Kachawar
-📧 shivamkachawar@gmail.com
-👤 Venkatesh Bogewar
-📧 venkateshbogewar@gmail.com
-👤 Chaitanya Moti
-📧 chaitanyamoti.cm@gmail.com
+
 
