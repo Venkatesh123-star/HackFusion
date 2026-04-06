@@ -70,8 +70,7 @@ Ensure you have the following installed:
 ✔ Firebase Authentication & Firestore 🔥
 ✔ QR Code Scanner Library 📷
 
-🛠 Clone the Repository
-git clone https://github.com/your-username/campus-management-system.git
+
 cd campus-management-system
 ▶ Run the App
 Open in Android Studio.
